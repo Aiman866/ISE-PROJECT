@@ -1,0 +1,15 @@
+{
+  "name": "verified-student-platform",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Verified Student Platform — SE-1001 Deliverable 4 (MERN modular monolith)",
+  "scripts": {
+    "install:all": "npm install --prefix server && npm install --prefix client",
+    "dev:server": "npm run dev --prefix server",
+    "dev:client": "npm run dev --prefix client",
+    "build": "npm run build --prefix client",
+    "start": "npm run build && npm start --prefix server",
+    "test": "npm test --prefix server",
+    "seed:demo": "npm run seed:demo --prefix server"
+  }
+}

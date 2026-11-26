@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+node_modules/
+dist/
+coverage/
+*.log
+.DS_Store
+
+# Temporary Jest JSON report (server/scripts/testReport.js)
+.jest-report.json
+
+.vs/

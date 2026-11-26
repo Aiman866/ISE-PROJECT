@@ -1,0 +1,14 @@
+| Check | Request | Runs | Min ms | Median ms | Max ms | Limit ms | Within limit | Result |
+|---|---|---|---|---|---|---|---|---|
+| Matches: friend | `/api/matches?category=friend` | 10 | 289 | 295 | 622 | 3000 | 10/10 | PASS |
+| Matches: study partner | `/api/matches?category=studyPartner` | 10 | 286 | 291 | 872 | 3000 | 10/10 | PASS |
+| Matches: roommate (Mehak) | `/api/matches?category=roommate` | 10 | 285 | 289 | 316 | 3000 | 10/10 | PASS |
+| Room Listing search (Mehak) | `/api/rooms` | 10 | 712 | 720 | 2290 | 3000 | 10/10 | PASS |
+| Ride Offer search | `/api/rides` | 10 | 781 | 786 | 805 | 3000 | 10/10 | PASS |
+| Own profile | `/api/profiles/me` | 10 | 143 | 144 | 157 | 2000 | 10/10 | PASS |
+| Another student's profile | `/api/profiles/6b041fae602f142df5da5c27` | 10 | 429 | 431 | 448 | 2000 | 10/10 | PASS |
+| Connections list | `/api/connections` | 10 | 143 | 146 | 157 | 2000 | 10/10 | PASS |
+| Notifications | `/api/notifications` | 10 | 142 | 144 | 159 | 2000 | 10/10 | PASS |
+| Confirm: send seat request | `POST /api/rides/:id/seats` | 10 | 431 | 444 | 775 | 2000 | 10/10 | PASS |
+| Confirm: accept seat request (transaction) | `POST /api/rides/seats/:id/accept` | 10 | 670 | 684 | 699 | 2000 | 10/10 | PASS |
+| Confirm: cancel accepted seat (transaction) | `POST /api/rides/seats/:id/cancel` | 10 | 502 | 513 | 1099 | 2000 | 10/10 | PASS |

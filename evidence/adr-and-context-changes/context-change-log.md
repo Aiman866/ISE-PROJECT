@@ -1,0 +1,48 @@
+# Context / Artefact Change Log
+
+Every change to PRD.md, architecture.md, AGENTS.md, ADRs, README.md (plan.md versions are tracked in `../plan-history/`).
+
+| Date | Artefact | Section | Change | Reason / trigger (slice or decision) | Approved by | Commit |
+|---|---|---|---|---|---|---|
+| 2026-11-23 | (all) | — | Copied D3 baseline into working layout: `PRD.md`, `architecture.md`, `AGENTS.md` (from `AGENTS (1).md`), `docs/ASR_Analysis.md`, `docs/adr/ADR-001..005`. Originals kept unchanged in `ISE_Deliverable3/`. | Stage 2 start | Team (HD-01) | 1a790c5 |
+| 2026-11-23 | PRD.md | Header, BR-07, BR-11, BR-12, EC-11, 11.11 (EC-36), §14, §16 | v1.1 → **v1.2**: overlap = same date+time, past departure refused, no upper limit; block/deletion/removal after departure rules; OQ-17/21/23/24 moved to "answered in 1.2". | HD-02, HD-03, HD-08, HD-10, HD-11, HD-12 | Team | 1a790c5 |
+| 2026-11-23 | architecture.md | Header, §7.4, §8.2, §8.3, §9.3, §9.6, §13 | OQ-24, OQ-21/23, OQ-17, removal-email and email-provider items marked Decided with references. | HD-02..HD-13, HD-18 | Team | 1a790c5 |
+| 2026-11-23 | ADR-001, 002, 004, 005 | Open-items tables | Open items resolved with date and HD reference; decisions themselves unchanged. | HD-03, HD-08, HD-12, HD-13, OQ-24 decisions | Team | 1a790c5 |
+| 2026-11-23 | AGENTS.md | Header, §2, §3, §9, §10, §11, §12, new §14 | Approved libraries, Atlas/Gmail, resolved open items removed from [Open] table, OQ-24 and overlap rules, new D4 workflow rules (slice-at-a-time, branches, evidence, plan history, secrets). | HD-06..HD-16, D4 requirements | Team | 1a790c5 |
+| 2026-11-23 | README.md | new | Created: product summary, context map, stack, setup outline, workflow. | Stage 2 | Team | 1a790c5 |
+| 2026-11-23 | docs/design/option-lists.md | new | Stage 3 artefact: allowed email endings, gender, degrees, interests, availability slots, study habits, areas, roommate fields, input limits (Proposed). | Context review B1, B3, B4 | Team pre-approved | 1a790c5 |
+| 2026-11-23 | PRD.md | Header, §16, new Appendix D | v1.2 → **v1.3**: Appendix D (D-01 to D-14) records approved implementation decisions (gender, required fields, limits, expense rounding/payer share, timezone, admin seeding, roommate request origin, pair rule, mutual seat contact, re-registration, no photo, NFR-01 group, cookie session). | HD-22 (context review B1–B16) | Team | 1a790c5 |
+| 2026-11-23 | architecture.md | new §14 | D4 implementation notes: cookie session, admin seeding, pair index, sweep 60 s, timezone, localhost demo. No ADR decision changed. | HD-22 | Team | 1a790c5 |
+| 2026-11-23 | AGENTS.md | Header, §2, §11 | PRD v1.3 reference; `cookie-parser` approved. | HD-22 | Team | 1a790c5 |
+| 2026-11-23 | architecture.md, AGENTS.md, ADR-001..005, ASR_Analysis.md, option-lists.md, README.md | various | **Pre-coding consistency pass** (requested by team): removed stale "[Open]" / "PRD v1.1" references for items already decided (OQ-17, OQ-21/23, OQ-24, removal email, roommate-request origin); AGENTS §8 overlap rule no longer says "[Open]" (contradicted §10); ADRs and ASR_Analysis get a D4 history note instead of rewriting their D3 rationale; option-lists records dev-only `gmail.com`; README status updated. | Validation pass before Stage 4 | Team | pending |
+| 2026-11-23 | PRD.md, architecture.md, AGENTS.md, README.md | PRD header/§14/§16/App. D; arch §9.4, §13; AGENTS §12 | PRD v1.3 → **v1.4**: D-15..D-19 settle every remaining open question (simplest-to-build); architecture §13 items 4, 6–9, 12 marked Decided; AGENTS §12 open table cleared. | HD-26 | Team | pending |
+| 2026-11-23 | PRD.md | Header, §16, Appendix D-12 | v1.4 → **v1.5**: D-12 revised, optional profile photo now provided. | HD-28 (S02 review loop 2) | Aakash | (S02 commit) |
+| 2026-11-23 | docs/design/data-model.md, api.md, wireframes.md | S02 sections | Photo fields + endpoints, matchReadiness, revised visual design. | HD-28, HD-29 | Aakash | (S02 commit) |
+| 2026-11-23 | docs/design/* | S03 sections | Matching API, public profile, registeredAt, matches + student profile wireframes, dark theme. | S03, HD-30, HD-31 | Aakash | (S03 commit) |
+| 2026-11-23 | docs/design/* | S05 sections | Connections + Notifications data model, API, Connect panel / Connections / bell wireframes. | S05 | Aakash | (S05 commit) |
+| 2026-11-23 | docs/design/*, plan.md | S06 sections; §2.3 | Blocks + Reports data model, API, Safety card wireframe; "no unblock" recorded. | S06, HD-33 | Aakash | (S06 commit) |
+| 2026-11-23 | PRD.md | Header, §16, Appendix D-20, D-21 | v1.5 → **v1.6**: Blocked list + unblock + re-block; remove a Connection. Reverses HD-33. | HD-35 (S07 review) | Aakash | (S19 commit) |
+| 2026-11-23 | AGENTS.md (§5.2 rule applied, no text change) | — | Two new Lifecycle-coordinator uses (unblock; blocked list with names) approved by the human as required by AGENTS §5.2. | HD-35 | Aakash | (S19 commit) |
+| 2026-11-23 | PRD.md | Header, §16, Appendix D-22 | v1.6 → **v1.7**: name search in matches. | HD-36 | Aakash | (S20 commit) |
+| 2026-11-23 | AGENTS.md | §4.3 dependency table, Administration row | Two new **count-only** arrows: Administration (L4) → Connections (L2) and → Shared Expenses (L3), for the admin overview. Both point down; no cycle; only aggregate count functions (`countsOverview`, `countsByUser`) are used; no records cross. AI stopped and asked (AGENTS §12) before changing it. | HD-40 | Aakash | (S22 commit) |
+| 2026-11-25 | PRD.md | Header, §16, Appendix D-23, D-24 | v1.7 → **v1.8**: paged result lists (ranking unchanged); admin overview, counts only. | HD-39 (S21), HD-40 (S22), accepted HD-41 | Aakash | (S17 commit) |
+| 2026-11-25 | architecture.md | §6.9, §7 dependency table, §14 | Administration row now lists the count-only arrows to Connections and Shared Expenses (already in AGENTS §4.3 since S22 — architecture.md had not been updated; divergence found in S17 and fixed); §14 notes on admin overview and paging. No ADR change. | HD-40, S17 consistency check | Aakash | (S17 commit) |
+| 2026-11-25 | README.md | Status | Status updated to "all slices accepted; S17 final validation". | HD-41 | Aakash | (S17 commit) |
+| 2026-11-25 | AGENTS.md, architecture.md, plan.md, README.md | AGENTS header + §2 table; architecture Sources; plan §1; README map | Stale "PRD v1.3/v1.4" references updated to v1.8 (text otherwise unchanged); README lists the final report, demo guide, AI sessions and Gate 5 files. | S17 consistency check ("cover gaps", 25 Nov) | Aakash | (S17 gap-closing commit) |
+| 2026-11-25 | docs/design/api.md, data-model.md, wireframes.md | new sections S07–S22 | Stage 3 artefacts had stopped at S06; S07–S22 endpoints, collections/indexes and screens added from the implemented code (field names checked against the code). | S17 consistency check | Aakash | (S17 gap-closing commit) |
+| 2026-11-25 | PRD.md | Header, §16, Appendix D-25 | v1.8 → **v1.9**: landing page for signed-out visitors (static, no data, no public API). | HD-43/HD-44, slice S23 | Aakash | (S23 commit) |
+| 2026-11-25 | PRD.md | Appendix D-26, §16 | Why this match breakdown recorded before/while building. | HD-43/HD-44, slice S24 | Aakash | (S24 commit) |
+| 2026-11-25 | PRD.md | Appendix D-27, §16 | Profile strength and tips recorded before/while building. | HD-43/HD-44, slice S25 | Aakash | (S25 commit) |
+| 2026-11-25 | PRD.md | Appendix D-28, §16 | Trust badges recorded before/while building. | HD-43/HD-44, slice S26 | Aakash | (S26 commit) |
+| 2026-11-25 | PRD.md | Appendix D-29, §16 | Settle-up per person recorded before/while building. | HD-43/HD-44, slice S27 | Aakash | (S27 commit) |
+| 2026-11-25 | PRD.md | Appendix D-30, §16 | Home dashboard recorded before/while building. | HD-43/HD-44, slice S28 | Aakash | (S28 commit) |
+| 2026-11-25 | PRD.md | Appendix D-31, §16 | Admin charts recorded before/while building. | HD-43/HD-44, slice S30 | Aakash | (S30 commit) |
+| 2026-11-25 | PRD.md | Appendix D-32, §16 | Room listing details and filters recorded before/while building. | HD-43/HD-44, slice S31 | Aakash | (S31 commit) |
+| 2026-11-25 | AGENTS.md, architecture.md | AGENTS §4.1 module table; architecture §6.6, §6.7, data table | New collections `RoomSavedSearches` (owner Rooms) and `RideSavedSearches` (owner Rides); no new dependency arrow (both modules already depend on Notifications, Profiles and the policy). | HD-44 Q7, slice S32 | Aakash | (S32 commit) |
+| 2026-11-25 | PRD.md | Appendix D-33, §16 | Saved searches and alerts recorded before/while building. | HD-43/HD-44, slice S32 | Aakash | (S32 commit) |
+| 2026-11-25 | PRD.md | Appendix D-34, §16 | Return trip and recurring commute recorded before/while building. | HD-43/HD-44, slice S33 | Aakash | (S33 commit) |
+| 2026-11-25 | PRD.md | Appendix D-35, §16 | Best fit room sort recorded before/while building. | HD-43/HD-44, slice S34 | Aakash | (S34 commit) |
+| 2026-11-25 | PRD.md | Appendix D-36, §16 | Group roommate matching recorded before/while building. | HD-43/HD-44, slice S35 | Aakash | (S35 commit) |
+| 2026-11-25 | docs/adr/ADR-004-module-communication.md | §8 Amendment notes | Records the two count-only arrows Administration → Connections / Shared Expenses. | HD-40 | Aakash | (final docs commit) |
+| 2026-11-25 | docs/adr/ADR-002-data-persistence.md | §8 Amendment notes | Records the RoomSavedSearches / RideSavedSearches collections and their owners. | HD-44 Q7 | Aakash | (final docs commit) |
+| 2026-11-25 | README.md | Access for evaluators | How to run, demo accounts, secrets shared privately. | Submission prep | Aakash | (final docs commit) |

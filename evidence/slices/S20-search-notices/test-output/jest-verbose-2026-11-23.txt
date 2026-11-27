@@ -1,0 +1,10 @@
+  console.log
+    NFR-02 match search timings (ms): 549, 441, 371, 388, 4624, 378, 387, 377, 369, 415
+
+      at Object.log (tests/matching.api.test.js:239:13)
+
+Test Suites: 10 passed, 10 total
+Tests:       196 passed, 196 total
+Snapshots:   0 total
+Time:        446.584 s
+Ran all test suites.

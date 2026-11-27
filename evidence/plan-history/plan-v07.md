@@ -1,0 +1,139 @@
+# plan.md — Implementation Plan
+
+| Field | Value |
+|---|---|
+| Plan version | **v07** |
+| Date | 23 November 2026 |
+| Stage | Stage 4 — S01, S02 accepted & integrated; S03 next |
+| Deadline | 27 November 2026 (final demo & submission) |
+| Context | `PRD.md` v1.5 (Appendix D) · `architecture.md` · `AGENTS.md` · `docs/adr/ADR-001..005` · `docs/design/option-lists.md` |
+| Previous versions | `evidence/plan-history/plan-v01.md` … `plan-v06.md` |
+
+---
+
+## 1. Product objective
+
+Deliver a responsive website where **verified COMSATS, FAST and NUST students** find compatible friends, study partners and roommates by Match Score, connect safely (contact details only after mutual acceptance; block and report), and organise **Room Listings, Ride Offers (with confirmed completion and ratings) and Shared Expenses** with people they trust. An admin keeps the platform safe (reports, removals, ride disputes, allowed email endings). Scope: PRD v1.4, FR-01 to FR-15.
+
+Success at the demo = the slices below are integrated, their acceptance criteria pass (Gates 1–4 per slice, Gate 5 for the whole product), and the evidence shows how each was built.
+
+## 2. Implementation assumptions and open issues
+
+### 2.1 Settled (human decisions — `evidence/stage2-validate-plan/human-decisions-2026-11-23.md`)
+- **Stack/infra:** MERN; MongoDB Atlas (replica set) DB `verified_student_platform`, tests on `verified_student_platform_test`; Gmail SMTP via Nodemailer; app runs on the team laptop for the demo; Git + GitHub (`Aakashijaz786/ise-project`).
+- **Libraries:** Mongoose, bcrypt, jsonwebtoken, cookie-parser, Nodemailer, Vite, React Router, Jest, Supertest, fraction library if needed (+ dotenv).
+- **OQ-24, OQ-21, OQ-23, removal email** resolved → PRD v1.2 BR-07, BR-11, BR-12, EC-36.
+- **Admin** account seeded from `.env`.
+- **S01 specifics (HD-23 to HD-25):** development seed also allows `gmail.com` so the team tests with their own inboxes (not in the demo DB); automated tests stub the mail boundary; registration is one form (email + password + confirm) → code → profile creation; Aakash leads S01.
+- **Former assumptions now team decisions (HD-26, PRD D-15/D-16):** sign-in = email + password after code verification; 6-digit code valid 10 min, 5 attempts, 60 s resend; email only for code + removal notice; single app instance; project scale.
+- **Retention & storage (HD-26, PRD D-19):** immediate hard delete except what the PRD keeps; reports keep reason text only; code fields on Users; seat marks/outcome/rating/challenge/dispute as fields on SeatRequests.
+
+### 2.2 Approved implementation decisions (HD-22, 23 Nov 2026)
+
+All context-review proposals B1–B16, C2 and D1 were approved ("approve all"). Product-facing ones are now **PRD v1.3 Appendix D (D-01 to D-14)**; technical ones are in **architecture.md §14**.
+
+| Review item | Now recorded as | Needed by slice |
+|---|---|---|
+| B1 gender field · B2 required fields · B14 no photo | PRD D-01, D-02, D-12 | S02 |
+| B3/B4 option lists & input limits | PRD D-03, `docs/design/option-lists.md` | S02+ |
+| B5/B6 whole-PKR split, payer share paid | PRD D-04, D-05 | S12 |
+| B7 UTC storage, PKT display | PRD D-06 | S10 |
+| B8 admin seeded, duplicate email refused | PRD D-07, arch §14 | S01 |
+| B9 httpOnly cookie session + `cookie-parser` | PRD D-14, arch §14, AGENTS §11 | S01 |
+| B10 roommate request records listing | PRD D-08 | S08/S09 |
+| B11 unordered-pair pending rule | PRD D-09, arch §14 | S05 |
+| B12 mutual seat contact | PRD D-10 | S11 |
+| B13 re-registration after self-deletion | PRD D-11 | S13 |
+| B15 NFR-01 with 3 users | PRD D-13 | S17 |
+| B16 sweep every 60 s | arch §14 | S14 |
+| C2 localhost demo | arch §14, README | S01 |
+| D1 time windows proved by tests + seeded past rides | this plan §3 (S14–S16) | S14–S16 |
+
+### 2.3 Not built / default behaviour (PRD D-17, D-18)
+No alternative registration (OQ-01), no appeal (OQ-05), no profile hiding (OQ-06), no payment reminders (OQ-08), no expense-disagreement flag (OQ-09), no suspension (OQ-11), nothing special for unreachable participants (OQ-16). Requests never expire (OQ-03); re-request after rejection allowed (OQ-04); listings never auto-expire (OQ-07). **No open question remains that blocks a slice.**
+
+## 3. Vertical slices
+
+Each slice is a user-visible capability built end to end (React screen → REST API → module service → MongoDB → checks). Infrastructure is built **only as far as the current slice needs it** (e.g. the mail boundary arrives in S01, the Notifications module in S05, the Lifecycle coordinator in S06).
+
+Priority: **P1** = core trust + matching (must demo), **P2** = student-life services, **P3** = ride completion/ratings/disputes (most complex; last). Mode: proposed HITL/AFK; confirmed at slice start.
+
+| Order | Slice | Capability (user-visible) | Requirements | Acceptance criteria | Depends on | Pri | Mode (proposed) | Lead | Status |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | **S01** Register, verify & sign in | Student registers with a university email, receives a real one-time code, verifies, sets a password, signs in/out; admin signs in | FR-01, BR-01, BR-15 (check), C-03, NFR-03 (auth boundary), EC-01 | AC-FR01-1, AC-FR01-2 + EC-01 checks (wrong/expired code, attempt limit, resend wait) | — | P1 | HITL — security boundary, first slice sets project structure | Aakash | **Accepted & integrated** (23 Nov) |
+| 2 | **S02** Create & edit profile (+ photo) | Verified student creates/edits profile, adds an optional photo; university & email fixed; contact details never in ordinary reads | FR-02 (part), BR-02, NFR-03, D-12 (revised, HD-28) | AC-FR02-1, AC-FR02-2; photo checks; NFR-01 timing (informal) | S01 | P1 | AFK — mostly CRUD, low risk | Aakash | **Accepted & integrated** (23 Nov, 3 Revise loops) |
+| 3 | **S03** Friend & study-partner matching | Choose friend / study partner, see ranked students with Match Score %, filter by degree & semester | FR-03, BR-20, BR-21, BR-22, NFR-02 | AC-FR03-1, AC-FR03-2, AC-FR03-4, (AC-FR03-6 pattern for these categories) — PRD Appendix A.1/A.2 as automated tests | S02 | P1 | HITL — core algorithm, exact arithmetic | TBD | Planned |
+| 4 | **S04** Roommate matching + same-gender limit | Roommate category with same-gender toggle, missing-field handling | FR-03, BR-14, BR-20–22 | AC-FR03-3, AC-FR03-5, AC-FR03-6 — Appendix A.3 | S03 | P1 | HITL — boundary cases (67.5→68, tie-break) | TBD | Planned |
+| 5 | **S05** Connection requests, contact sharing & notifications | Send / withdraw / accept / reject; contacts appear after accept; notification list with clear | FR-04, FR-14 (base), BR-03, BR-04, NFR-03, EC-05 | AC-FR04-1, AC-FR04-2, AC-FR04-3, AC-FR14-1 | S03 | P1 | HITL — Contact Visibility policy + concurrency index | TBD | Planned |
+| 6 | **S06** Block & report | Block a student (cascade via Lifecycle coordinator); report with reason, reporter anonymous | FR-05, BR-05, BR-13, BR-17 | AC-FR05-1, AC-FR05-2 | S05 | P1 | HITL — first cross-module transaction | TBD | Planned |
+| 7 | **S07** Admin: reports & email endings | Admin reviews/dismisses reports, removes accounts (email sent, re-registration refused), manages allowed endings | FR-15 (part), BR-15, EC-25, EC-26 | AC-FR15-1 (listing/ride parts re-checked after S13), AC-FR15-2, AC-FR15-3 | S06 | P1 | HITL — role separation, removal cascade | TBD | Planned |
+| 8 | **S08** Room Listing management | Create, edit, update places, mark filled, delete; one active listing | FR-07, BR-06 | AC-FR07-1, AC-FR07-2, AC-FR07-3 | S05 | P2 | AFK — CRUD + one partial index | TBD | Planned |
+| 9 | **S09** Room Listing search with Match Score | Filter by budget & location, same-gender limit, ordered by roommate score, "Match Score not available" last; send roommate request | FR-06, BR-21.3, BR-22 | AC-FR06-1 … AC-FR06-4 | S04, S08 | P2 | HITL — reuses scoring engine | TBD | Planned |
+| 10 | **S10** Ride Offers: create, edit, cancel, search | Post/edit/cancel ride (no past, no same date+time overlap), search by destination & date, same-gender limit | FR-08, FR-09, BR-07, BR-09, BR-18 | AC-FR08-1, AC-FR09-1, AC-FR09-2 | S02 | P2 | AFK — CRUD + overlap index | TBD | Planned |
+| 11 | **S11** Seat Requests | Request seat, owner accepts/rejects (sees no-show count), last-seat race, rider cancels; contacts shared | FR-10, BR-08, BR-18, EC-15, EC-16 | AC-FR10-1, AC-FR10-2, AC-FR10-3, AC-FR08-2 | S10, S05 (policy) | P2 | HITL — atomic seat allocation | TBD | Planned |
+| 12 | **S12** Shared Expenses | Record expense with connected students (equal/custom), view who owes what, payer marks paid, edit/delete while unpaid | FR-12, FR-13, BR-10 | AC-FR12-1, AC-FR12-2, AC-FR12-3, AC-FR13-1, AC-FR13-2 | S05 | P2 | AFK — clear rules | TBD | Planned |
+| 13 | **S13** Delete account (full cascade) | Student deletes account; everything removed except Shared Expenses ("Deleted student"); admin removal uses the same cascade | FR-02 (delete), BR-12, BR-16, EC-03, EC-25 | AC-FR02-3; re-check AC-FR15-1 | S06–S12 | P2 | HITL — largest transaction | TBD | Planned |
+| 14 | **S14** Ride completion & no-shows | After departure both confirm; 48 h window; outcomes per BR-23 table; no-show count; reminders via settle + sweep | FR-11 (part), BR-19, BR-23, BR-24, EC-30–33, EC-36 | AC-FR11-2, AC-FR11-3, AC-FR11-4, AC-FR11-6, AC-FR11-7 — Appendix B | S11 | P3 | HITL — state machine + time | TBD | Planned |
+| 15 | **S15** Ratings & correction | Rate owner 1–5 within 7 days of completion; one correction within 24 h; "New – n ratings" / average | FR-11 (ratings), BR-25, BR-26, EC-18, EC-34 | AC-FR11-1, AC-FR11-5, AC-FR11-9 | S14 | P3 | HITL — boundary times | TBD | Planned |
+| 16 | **S16** Ride disputes & rating challenges | Disputed seats and rating challenges go to admin; admin decides; both notified | FR-11, FR-15, BR-27, EC-35 | AC-FR11-8, AC-FR15-4, AC-FR15-5 | S15, S07 | P3 | HITL | TBD | Planned |
+| 17 | **S18** UI design pass | Make the interface visually attractive and attention-grabbing (colours, hero/landing, cards, icons, empty states, consistent components) across all built screens, keeping 360 px + laptop support | NFR-01, NFR-04, client feedback on usability | No behaviour change: full regression suite still passes; screens reviewed by the team | S01–S16 (built screens) | P2 | HITL — the team reviews the look | TBD | Planned (added v05 from S01 review) |
+| 18 | **S17** Final validation & demo readiness | Seed demo data, end-to-end run of main flows, NFR-02 timings (10 runs), NFR-04 (360 px & 1366×768), NFR-01 with 3 users, CCP metrics | NFR-01–04, Gate 5 | All ACs re-run; Gate 5 | all | — | HITL | TBD | Planned |
+
+### 3.1 Dependency sketch
+```
+S01 → S02 → S03 → S04 ─────────────┐
+              └→ S05 → S06 → S07   ├→ S09
+                  ├→ S08 ──────────┘
+                  ├→ S12
+        S02 → S10 → S11 (+S05) → S14 → S15 → S16 (+S07)
+        S06…S12 → S13 ;  S01–S16 → S18 (UI pass) → S17
+```
+
+### 3.2 Timeline (target, revised as reality changes)
+| Day | Target |
+|---|---|
+| Sun 23 Nov | Stage 2 complete (v02); S01 started |
+| Mon 24 Nov | S01–S05 (P1 core) |
+| Tue 25 Nov | S06–S07, S08–S10 |
+| Wed 26 Nov | S11–S13, S14–S16 (P3, as far as time allows), S18 UI pass |
+| Thu 27 Nov | S17 final validation, report, demo |
+
+**Scope-cut rule:** if a P3 slice cannot pass its gates by Wed 26 Nov evening, it is removed from the demo scope via a recorded plan version (with reason), never left half-working.
+
+## 4. Definition of Done (per slice)
+1. Gate 1 recorded before coding (scope, requirement links, ACs).
+2. Implemented on branch `slice/Sxx-…` by the AI agent under the chosen mode.
+3. Gate 2: the slice's ACs + relevant negative/EP/BVA checks pass, results recorded in `evidence/slices/Sxx-…/tests.md`.
+4. Gate 3: AGENTS.md §13 self-check passes (dependency table, no unapproved libs, no client-side rules, no open item silently resolved).
+5. Gate 4: full regression suite passes.
+6. Human decision (Accept / Revise / Reject) recorded with reason.
+7. Merged to `main`; Workflow Evidence Log row completed.
+8. `plan.md` status updated; new version saved if sequencing/scope/decisions changed.
+
+## 5. Supporting artefacts (Stage 3, generated just in time)
+| Artefact | When | Location |
+|---|---|---|
+| Option lists & input limits | Stage 2 (done, proposed) | `docs/design/option-lists.md` |
+| API contract per slice | At slice start | `docs/design/api.md` (grows per slice) |
+| Data model / indexes | At slice start | `docs/design/data-model.md` |
+| UI wireframes (team may review) | S01/S02 start, then per new screen | `docs/design/wireframes.md` |
+| Test ideas per slice | Step 3 of each loop | `evidence/slices/Sxx-…/tests.md` |
+
+## 6. Slice status summary
+| Status | Slices |
+|---|---|
+| Accepted & integrated | S01, S02 |
+| In progress | — |
+| Planned | S03–S18 |
+| Cut | — |
+
+## 7. Change history
+| Version | Date | Change | Trigger |
+|---|---|---|---|
+| v07 | 23 Nov 2026 | S02 Accepted & integrated after three Revise loops (edit bug, photo + palette, remove-photo link). S03 next. | S02 human review loop 4 |
+| v06 | 23 Nov 2026 | S02 review: scope change — optional profile photo added (HD-28, reverses D-12; PRD v1.5); professional design system brought forward into S02 (HD-29), so S18 shrinks to final polish. S02 now in loop 3. | S02 human review loops 1–2 |
+| v05 | 23 Nov 2026 | S01 Accepted & integrated (real Gmail test passed). Human review feedback "UI should be attention-grabbing, do it after the slices" → new slice **S18 UI design pass** before S17. S02 next. | S01 human review |
+| v04 | 23 Nov 2026 | All remaining open items settled "for ease of development" (HD-26): former assumptions confirmed, deferred OQs fixed as not-built/defaults, retention and storage forms decided (PRD v1.4 D-15..D-19). §2.1 and §2.3 rewritten. Slices unchanged. | HD-26 |
+| v03 | 23 Nov 2026 | S01 prepared: lead = Aakash (HD-24), dev-only `gmail.com` ending and stubbed mail in tests (HD-23), one-form registration flow (HD-25); S01 status Ready. Pre-coding consistency pass fixed stale [Open]/v1.1 references in architecture.md, AGENTS.md, ADRs. | HD-23..HD-25, validation pass |
+| v02 | 23 Nov 2026 | All review proposals approved (HD-22): §2.2 converted from "Proposed" to "Approved" with pointers to PRD v1.3 Appendix D and architecture.md §14; cookie-parser added to libraries; stage set to ready for S01. Slices, order and priorities unchanged. | Team approval "approve all" |
+| v01 | 23 Nov 2026 | First plan: objective, settled/proposed/deferred assumptions, 17 vertical slices with priorities, dependencies, ACs, modes, timeline, DoD | Stage 2 review + human decisions HD-01..HD-19 |

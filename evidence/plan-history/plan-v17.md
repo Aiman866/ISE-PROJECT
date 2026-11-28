@@ -113,7 +113,7 @@ Priority: **P1** = core trust + matching (must demo), **P2** = student-life serv
 | — | ~~#13 Ride fuel-cost split~~ | — | Conflicts with NG4 and EC-19 | — | — | — | — | — | **Dropped** (Q1, HD-44: NG4 stays) |
 | 18 | **S17** Final validation & demo readiness | Seed demo data, end-to-end run of main flows, NFR-02 timings (10 runs), NFR-04 (360 px & 1366×768), NFR-01 with 3 users, CCP metrics | NFR-01–04, Gate 5 | All ACs re-run; Gate 5 | all | — | HITL | Aakash* | Checks done 25 Nov (`evidence/final-validation/`); **re-run after wave 2** (full suite, NFR-02, 360 px of new screens); Gate 5 sign-off pending |
 
-\* Lead recorded provisionally as Aakash Ijaz (HD-42); the team will confirm slice ownership (Aiman Noor, Minal Ali, Aakash Ijaz) before submission. **Note:** Slice ownership is documented in plan v22 and `evidence/group-contribution-log.md`.
+\* Slice lead was not finalized in this version; see plan v22 for the recorded ownership.; the team will confirm slice ownership (Aiman Noor, Minal Ali, Aakash Ijaz) before submission. **Note:** Slice ownership is documented in plan v22 and `evidence/group-contribution-log.md`.
 
 ### 3.1 Dependency sketch
 ```

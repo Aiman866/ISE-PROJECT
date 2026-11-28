@@ -22,7 +22,7 @@ Decisions given by the team to the AI agent before Stage 2 planning. These resol
 | HD-11 | **OQ-24** detail — account deleted after departure | Ride record stays; the deleted student's unconfirmed seats end as "Not completed"; ratings they already gave still count and show as "Deleted student"; if the owner deleted their account, no new ratings can be given. | BR-12, ADR-004 Delete row, ADR-005 |
 | HD-12 | **OQ-23** — ride posting window | A departure time in the past is refused; no upper limit on how far ahead a ride can be posted. | FR-08, BR-07 |
 | HD-13 | Account-removal email reliability (architecture.md §13 item 3) | Send once after the removal transaction commits; log a failure; no retry queue / pending-email record. | ADR-004, architecture.md §8.2 |
-| HD-14 | GitHub | Repository: `https://github.com/Aakashijaz786/ise-project` (remote `origin`). | Integration evidence |
+| HD-14 | GitHub | Repository: `https://github.com/Aiman866/ISE-PROJECT.git` (remote `origin`). | Integration evidence |
 | HD-15 | Database | Use a dedicated database `verified_student_platform` on the team's Atlas cluster (not the existing `store_listener` DB). Credentials kept in git-ignored `.env`. | ADR-002, README setup |
 | HD-16 | Email | Gmail SMTP account provided; credentials kept in git-ignored `.env`. | ADR-003 mail boundary |
 | HD-17 | Existing code / missing doc | Assumed by AI, team did not object: start from scratch; `Architectural_Decisions.md` treated as unavailable (supporting history only). | — |

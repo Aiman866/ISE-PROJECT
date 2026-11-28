@@ -30,4 +30,4 @@
 | 2026-11-25 | Aiman Noor* | S23 review loops | Rejected the first landing page (HD-46), asked for real campus photos (HD-47) and stronger engagement (HD-48), trimmed team/credits text | slices/S23-landing-page/ |
 | 2026-11-25 | Aakash Ijaz* | Wave 2 acceptance | Accepted S23–S35 and delegated the test phase and pushes (HD-49) | stage2-validate-plan/human-decisions-2026-11-23.md |
 
-\* Initially recorded under the provisional ownership of HD-42 (25 Nov 2026); slice attribution was reassigned to the team's agreed work division on 28 Nov 2026 (plan v22).| <YYYY-MM-DD> | <Aiman Noor or Minal Ali> | <slice or activity> | <what they actually did: AI interaction, decision, fix, test, integration, docs> | <path to evidence> |
+\* Initially recorded under the provisional ownership of HD-42 (25 Nov 2026); slice attribution was reassigned to the team's agreed work division on 28 Nov 2026 (plan v22).

@@ -658,7 +658,7 @@ Once you answer, Stage 2 starts. I'll copy the D3 documents to the project root 
 ### Human — 2026-11-23 08:17:06
 
 leme share a gothub repo
-https://github.com/Aakashijaz786/ise-project
+https://github.com/Aiman866/ISE-PROJECT.git
 
 <pasted_content id="debb">
 
@@ -978,7 +978,7 @@ for now dont code for now
 
 ### AI — 2026-11-23 09:02:23
 
-I committed and pushed the first version: `1a790c5`, "Stage 2 complete: validated context, plan v02, evidence setup". It's live on the `main` branch at https://github.com/Aakashijaz786/ise-project.
+I committed and pushed the first version: `1a790c5`, "Stage 2 complete: validated context, plan v02, evidence setup". It's live on the `main` branch at https://github.com/Aiman866/ISE-PROJECT.git.
 
 - **41 files** went in: the D3 baseline, the working documents, `README.md`, `plan.md` v02, both saved plan versions, the option lists and the whole `evidence/` folder.
 - **Your secrets did not go in.** Only `.env.example` with placeholders was committed; `.env` with your passwords stayed on your machine. I checked before committing.

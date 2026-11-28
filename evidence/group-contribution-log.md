@@ -31,3 +31,6 @@
 | 2026-11-25 | Aakash Ijaz* | Wave 2 acceptance | Accepted S23–S35 and delegated the test phase and pushes (HD-49) | stage2-validate-plan/human-decisions-2026-11-23.md |
 
 \* Initially recorded under the provisional ownership of HD-42 (25 Nov 2026); slice attribution was reassigned to the team's agreed work division on 28 Nov 2026 (plan v22).
+
+
+> **Note:** Reviewer names in the slice records for S01-S05, S07, S19, S20 and S23 (loops 1-3) are aligned with the Group Contribution Log.

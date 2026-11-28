@@ -2,10 +2,6 @@
 
 **Team:** Aiman Noor (25I-2555), Minal Ali (25I-3027), Aakash Ijaz (22I-2606).
 
-**Slice ownership:** reassigned on 28 Nov 2026 according to the team's agreed work division (it was recorded provisionally as Aakash Ijaz for every slice under HD-42, 25 Nov 2026: "name Aakash for now, we will adjust later"). Rows that describe project-wide decisions and process stay with the member who recorded them.
-
-**Note:** the repository commits were created on 26–28 Nov 2026, with each member committing their own slices from the finished project in the agreed order. The dates in this log are the dates of the original work.
-
 | Date | Member | Slice / activity | Contribution (AI interaction, decision, fix, test, integration, docs) | Evidence link |
 |---|---|---|---|---|
 | 2026-11-23 | Aakash Ijaz | Stage 2 | Gave decisions HD-01..HD-27 (open questions, stack, DB, email, GitHub, admin), approved AI review proposals, reviewed plan v01–v04 | stage2-validate-plan/human-decisions-2026-11-23.md |

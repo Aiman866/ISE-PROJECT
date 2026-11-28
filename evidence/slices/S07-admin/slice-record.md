@@ -73,7 +73,7 @@ Result: **PASS**.
 ## Step 7 — Human review
 | Loop | Decision | Reviewer | Reason |
 |---|---|---|---|
-| 1 | **Accept** | Aakash Ijaz | Reviewed the admin panel; during the review requested the S19 features (HD-35); then "accept both". |
+| 1 | **Accept** | Minal Ali | Reviewed the admin panel; during the review requested the S19 features (HD-35); then "accept both". |
 
 ## Step 8 — Integration
 Merged into `main` and pushed (git log "Merge slice S07").

@@ -71,7 +71,7 @@ Result: **PASS**.
 ## Step 7 — Human review
 | Loop | Decision | Reviewer | Reason |
 |---|---|---|---|
-| 1 | **Accept** | Aakash Ijaz | Used block → notice on Matches; "accept both". Asked for a ✕ on notices and a search bar (new slice S20, HD-36; screenshot `test-output/review-matches-notice-and-search-request.png`). |
+| 1 | **Accept** | Minal Ali | Used block → notice on Matches; "accept both". Asked for a ✕ on notices and a search bar (new slice S20, HD-36; screenshot `test-output/review-matches-notice-and-search-request.png`). |
 
 ## Step 8 — Integration
 Merged into `main` and pushed (git log "Merge slice S19").

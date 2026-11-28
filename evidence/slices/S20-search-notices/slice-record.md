@@ -43,7 +43,7 @@ Automated **196/196** (8 new). Dev smoke test: "hir" → Hira Malik 70; "KHAN" �
 ## Step 7 — Human review
 | Loop | Decision | Reviewer | Reason |
 |---|---|---|---|
-| 1 | **Accept** | Aakash Ijaz | "accept both" (S20 + S08). |
+| 1 | **Accept** | Aiman Noor | "accept both" (S20 + S08). |
 
 ## Step 8 — Integration
 Merged into `main` (git log "Merge slice S20").

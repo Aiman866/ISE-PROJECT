@@ -87,7 +87,7 @@ Result: **PASS**.
 ## Step 7 — Human review
 | Loop | Decision | Reviewer | Reason |
 |---|---|---|---|
-| 1 | **Accept** | Aakash Ijaz | Tried matching in the browser on demo data and the new dark theme: "accept move to next now". |
+| 1 | **Accept** | Aiman Noor | Tried matching in the browser on demo data and the new dark theme: "accept move to next now". |
 
 Unnecessary functionality? None: roommate tab is visible but disabled until S04. Architecture respected (Gate 3).
 

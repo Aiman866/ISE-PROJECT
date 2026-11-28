@@ -72,7 +72,7 @@ Screenshots: `test-output/v2-*.jpg/png` (first version kept as `landing-*.jpg/pn
 
 | Loop | Decision | Reviewer | Reason |
 |---|---|---|---|
-| 1 | **Revise** | Aakash Ijaz | First version looked childish; wants a professional, 3D-style, multi-section page with real photos (HD-46). |
+| 1 | **Revise** | Aiman Noor | First version looked childish; wants a professional, 3D-style, multi-section page with real photos (HD-46). |
 | 2 | | | |
 
 ## Revise loop 2 (25 Nov 2026, HD-47) — real campus photos, more scroll and 3D
@@ -90,7 +90,7 @@ Screenshots: `test-output/v2-*.jpg/png` (first version kept as `landing-*.jpg/pn
 
 | Loop | Decision | Reviewer | Reason |
 |---|---|---|---|
-| 2 | **Revise** | Aakash Ijaz | Wanted real campus photos used across the site and more scroll/3D effects (HD-47). |
+| 2 | **Revise** | Aiman Noor | Wanted real campus photos used across the site and more scroll/3D effects (HD-47). |
 | 3 | | | |
 
 ## Revise loop 3 (25 Nov 2026, HD-48) — engagement, honest marketing, more scroll/3D
@@ -106,7 +106,7 @@ Screenshots: `test-output/v2-*.jpg/png` (first version kept as `landing-*.jpg/pn
 
 | Loop | Decision | Reviewer | Reason |
 |---|---|---|---|
-| 3 | **Revise** | Aakash Ijaz | Wanted a more engaging, marketing-led landing page with more scroll/3D (HD-48). |
+| 3 | **Revise** | Aiman Noor | Wanted a more engaging, marketing-led landing page with more scroll/3D (HD-48). |
 | 4 | | | |
 
 ## Revise loop 4 (25 Nov 2026) — trims requested by the human

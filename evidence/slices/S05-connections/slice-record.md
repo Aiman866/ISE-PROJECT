@@ -84,8 +84,8 @@ Result: **PASS**.
 ## Step 7 — Human review
 | Loop | Decision | Reviewer | Reason |
 |---|---|---|---|
-| 1 | **Revise** | Aakash Ijaz | Sent a study-partner request to demo student Ayesha and accepted it from her account. Found an empty red error box on the sign-in page; asked whether to add in-app chat. Fixes + WhatsApp intro message (HD-32) in `iterations.md` #4–#6. |
-| 2 | **Accept** | Aakash Ijaz | "ok lestsgoooo" after the fixes. |
+| 1 | **Revise** | Minal Ali | Sent a study-partner request to demo student Ayesha and accepted it from her account. Found an empty red error box on the sign-in page; asked whether to add in-app chat. Fixes + WhatsApp intro message (HD-32) in `iterations.md` #4–#6. |
+| 2 | **Accept** | Minal Ali | "ok lestsgoooo" after the fixes. |
 
 Unnecessary functionality? In-app chat deliberately **not** built (NG3, HD-32). Architecture respected (Gate 3).
 

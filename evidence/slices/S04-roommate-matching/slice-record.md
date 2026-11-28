@@ -73,7 +73,7 @@ Result: **PASS**.
 ## Step 7 — Human review
 | Loop | Decision | Reviewer | Reason |
 |---|---|---|---|
-| 1 | **Accept** | Aakash Ijaz | Tried the Roommates tab and the same-gender switch with the A.3 demo data: "best now proceed further". |
+| 1 | **Accept** | Aiman Noor | Tried the Roommates tab and the same-gender switch with the A.3 demo data: "best now proceed further". |
 
 Unnecessary functionality? None. Architecture respected (Gate 3).
 

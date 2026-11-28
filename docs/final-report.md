@@ -1,6 +1,6 @@
 # Final Project Report — Verified Student Platform
 
-**Course:** SE-1001 Introduction to Software Engineering · **Deliverable:** D4 (final product) · **Date:** 25 November 2026
+**Course:** SE-1001 Introduction to Software Engineering · **Deliverable:** D4 (final product) · **Date:** 25 November 2026 (ownership and contribution sections updated 28 November 2026)
 **Team:** Aiman Noor (25I-2555), Minal Ali (25I-3027), Aakash Ijaz (22I-2606) · **Client:** Samia Ali
 **Repository:** github.com/Aiman866/ISE-PROJECT · **Context:** `PRD.md` v1.8, `architecture.md`, `AGENTS.md`, ADR-001…005, `plan.md` v22
 
@@ -66,7 +66,7 @@ Scope additions requested by the team during reviews (each recorded as a human d
 ## 4. How we worked (AI-native workflow)
 
 - **Stage 2:** the AI reviewed PRD, architecture, AGENTS and ADRs → 16 gaps, 5 ambiguities, 4 demo risks (`evidence/stage2-validate-plan/context-review-2026-11-23.md`); the team resolved them (HD-01…HD-27) before any code.
-- **Plan:** `plan.md` went through **16 versions** (`evidence/plan-history/plan-v01.md` … `plan-v15.md` + live v16), each with a recorded trigger (scope change, merge of S09 into S08, deferred testing, batch review).
+- **Plan:** `plan.md` went through **22 versions** (`evidence/plan-history/plan-v01.md` … `plan-v21.md` + live v22), each with a recorded trigger (scope change, merge of S09 into S08, deferred testing, batch review).
 - **Stage 4 loop:** every slice has a record with the 9 steps and Gates 1–4 (`evidence/slices/Sxx-*/slice-record.md`), its own branch, and a merge commit. Modes were chosen per slice (HITL for security, matching and transactions; AFK for CRUD and UI).
 - **Revised / rejected AI output (examples):**
   - S02 went through **3 Revise loops** (an edit bug the tests had missed, the "AI-looking" palette replaced, a link removed).
@@ -147,7 +147,7 @@ The four API scenarios in `server/scripts/smoke.js` were run against the running
 
 ## 9. Group contribution summary
 
-Slice ownership follows the team's agreed work division. **Aiman Noor:** S01–S04, S20, S23–S25, S28, S34, S35, plus project setup, requirements, design documentation and shared client code. **Minal Ali:** S05, S07, S18, S19, S21, S22, S26, S27, S29–S31, plus architecture decision records, planning, the final report and evidence logs. **Aakash Ijaz:** S06, S08, S10–S17, S32, S33, plus shared server code, scripts and cross-cutting tests. Ownership was first recorded provisionally as Aakash Ijaz (HD-42) and was reassigned on 28 Nov 2026 in `plan.md` (v22), the slice records, `evidence/workflow-evidence-log.md` and `evidence/group-contribution-log.md`. Every member is expected to be able to explain the architecture, the plan history and the main decisions.
+Slice ownership follows the team's agreed work division. **Aiman Noor:** S01–S04, S20, S23–S25, S28, S34, S35, plus project setup, requirements, design documentation and shared client code. **Minal Ali:** S05, S07, S18, S19, S21, S22, S26, S27, S29–S31, plus architecture decision records and evidence logs. **Aakash Ijaz:** S06, S08, S10–S17, S32, S33, plus S17 final validation, the final report, shared server code, scripts and cross-cutting tests. Ownership was first recorded provisionally as Aakash Ijaz (HD-42) and was reassigned on 28 Nov 2026 in `plan.md` (v22), the slice records, `evidence/workflow-evidence-log.md` and `evidence/group-contribution-log.md`. Every member is expected to be able to explain the architecture, the plan history and the main decisions.
 
 ## 10. How to run
 
@@ -157,10 +157,10 @@ See `README.md` → *Setup and run*: copy `.env.example` to `.env`, `npm run ins
 
 | What | Where |
 |---|---|
-| Plan history | `evidence/plan-history/plan-v01.md` … `plan-v15.md`, live `plan.md` (v16) |
+| Plan history | `evidence/plan-history/plan-v01.md` … `plan-v21.md`, live `plan.md` (v22) |
 | Workflow Evidence Log | `evidence/workflow-evidence-log.md` |
 | Slice records (9 steps, Gates 1–4, decisions) | `evidence/slices/` |
-| Human decisions HD-01…HD-42 | `evidence/stage2-validate-plan/human-decisions-2026-11-23.md` |
+| Human decisions HD-01HD-49 | `evidence/stage2-validate-plan/human-decisions-2026-11-23.md` |
 | Context changes (PRD, architecture, AGENTS) | `evidence/adr-and-context-changes/context-change-log.md` |
 | Test runs | `evidence/test-runs/` |
 | Gate 5 final check | `evidence/final-validation/` |

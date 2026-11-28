@@ -21,7 +21,8 @@
 | 2026-11-23 | Minal Ali* | S21 | Requested pagination and "big numbers" display (HD-39) | slices/S21-pagination/ |
 | 2026-11-23 | Minal Ali* | S22 | Requested admin activity view; chose count-only arrows + "totals + per-student counts" when the AI asked (HD-40) | slices/S22-admin-overview/ |
 | 2026-11-24/25 | Aakash Ijaz* | Batch review | Manually tested S10–S22; Accept for all (HD-41); set provisional ownership (HD-42) | slice records step 7 |
-| 2026-11-25 | Aakash Ijaz* | S17 + final report | Final validation run, plan v16, PRD v1.8, final report | final-validation/, ../docs/final-report.md |
+| 2026-11-25 | Aakash Ijaz* | S17 | Final validation run (Gate 5) | final-validation/ |
+| 2026-11-25 | Minal Ali* | Plan, PRD, final report | Plan v16, PRD v1.8, final report | ../docs/final-report.md |
 | 2026-11-25 | Aakash Ijaz* | Wave 2 decisions | Asked for 15 features ("build them all"), required plan-first/no-code phase, answered Q1–Q8 (HD-43, HD-44), chose fast mode (HD-45) | stage2-validate-plan/wave2-feature-review-2026-11-25.md |
 | 2026-11-25 | Aiman Noor* | S23, S24, S25, S28, S34, S35 | Directed the build of the wave-2 matching, landing, profile-strength and dashboard slices | slices/S23-… … slices/S35-… |
 | 2026-11-25 | Minal Ali* | S26, S27, S29, S30, S31 | Directed the build of the wave-2 trust badges, settle-up, UI feel, admin charts and room details slices | slices/S26-… … slices/S31-… |
@@ -29,4 +30,4 @@
 | 2026-11-25 | Aiman Noor* | S23 review loops | Rejected the first landing page (HD-46), asked for real campus photos (HD-47) and stronger engagement (HD-48), trimmed team/credits text | slices/S23-landing-page/ |
 | 2026-11-25 | Aakash Ijaz* | Wave 2 acceptance | Accepted S23–S35 and delegated the test phase and pushes (HD-49) | stage2-validate-plan/human-decisions-2026-11-23.md |
 
-\* Recorded under the provisional ownership of HD-42 (25 Nov 2026).
+\* Initially recorded under the provisional ownership of HD-42 (25 Nov 2026); slice attribution was reassigned to the team's agreed work division on 28 Nov 2026 (plan v22).| <YYYY-MM-DD> | <Aiman Noor or Minal Ali> | <slice or activity> | <what they actually did: AI interaction, decision, fix, test, integration, docs> | <path to evidence> |

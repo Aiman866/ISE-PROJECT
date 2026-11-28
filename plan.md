@@ -20,7 +20,7 @@ Success at the demo = the slices below are integrated, their acceptance criteria
 ## 2. Implementation assumptions and open issues
 
 ### 2.1 Settled (human decisions — `evidence/stage2-validate-plan/human-decisions-2026-11-23.md`)
-- **Stack/infra:** MERN; MongoDB Atlas (replica set) DB `verified_student_platform`, tests on `verified_student_platform_test`; Gmail SMTP via Nodemailer; app runs on the team laptop for the demo; Git + GitHub (`Aakashijaz786/ise-project`).
+- **Stack/infra:** MERN; MongoDB Atlas (replica set) DB `verified_student_platform`, tests on `verified_student_platform_test`; Gmail SMTP via Nodemailer; app runs on the team laptop for the demo; Git + GitHub (`Aiman866/ISE-PROJECT`).
 - **Libraries:** Mongoose, bcrypt, jsonwebtoken, cookie-parser, Nodemailer, Vite, React Router, Jest, Supertest, fraction library if needed (+ dotenv).
 - **OQ-24, OQ-21, OQ-23, removal email** resolved → PRD v1.2 BR-07, BR-11, BR-12, EC-36.
 - **Admin** account seeded from `.env`.

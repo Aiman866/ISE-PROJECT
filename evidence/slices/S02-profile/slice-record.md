@@ -78,7 +78,7 @@ Result: **PASS**.
 |---|---|---|---|
 | 1 | **Revise** | Aiman Noor | Editing an existing profile failed ("University and university email cannot be changed") although nothing fixed was changed — a real defect the automated tests missed. Also asked for a professional, eye-catching UI now. Fix + redesign in `iterations.md` #4–#5; new tests T16, T17. |
 | 2 | **Revise** | Aiman Noor | Edit now works. Two changes requested: (a) students should be able to add a profile photo — a scope change that reverses PRD D-12 (recorded as HD-28, PRD v1.5, plan v06); (b) the purple/pink gradient + emoji look "looks like AI" — replace with a professional palette (HD-29). Screenshot: `test-output/review2-profile-before-photo-and-palette.png`. Work in `iterations.md` #6–#7; tests T18–T22. |
-| 3 | **Revise** (small) | Aakash Ijaz | Photo works. The "Remove photo" text link under the avatar is unnecessary: the camera button alone should change the photo. Screenshot: `test-output/review3-remove-photo-link.png`. `iterations.md` #8. |
+| 3 | **Revise** (small) | Aiman Noor | Photo works. The "Remove photo" text link under the avatar is unnecessary: the camera button alone should change the photo. Screenshot: `test-output/review3-remove-photo-link.png`. `iterations.md` #8. |
 | 4 | **Accept** | Aiman Noor | Re-tested after loop 3: create, edit, photo upload/replace and the new design all work ("ok so next move next"). |
 
 Unnecessary functionality? The "Remove photo" link was removed at the human's request (loop 3). Architecture respected (Gate 3).

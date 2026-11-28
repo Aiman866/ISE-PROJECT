@@ -4,7 +4,7 @@
 |---|---|
 | Slice ID | S17 |
 | Requirement(s) | NFR-01 … NFR-04, Gate 5, all ACs (regression), PRD D-13 |
-| Lead member | Aakash Ijaz (provisional, HD-42 — ownership to be confirmed by the team) |
+| Lead member | Aakash Ijaz |
 | plan.md version at start | v16 |
 | Git branch | `slice/S17-final-validation` |
 | Status | **Checks done — awaiting human Gate 5 sign-off** (NFR-01 user timing still to do by the team) |

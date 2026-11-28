@@ -4,7 +4,7 @@
 |---|---|
 | Slice IDs | S10 (offers: create, edit, cancel, search) + S11 (seat requests) — built together (plan v15) |
 | Requirement(s) | FR-08, FR-09, FR-10, BR-07 (same date+time overlap, no past departures — HD-03, HD-12), BR-08 (last seat), BR-09, BR-11 (block cancels upcoming seats), BR-14, BR-18, BR-24 (owner sees no-show count), EC-11 … EC-16, NFR-03, PRD D-06 (Pakistan time), D-10 (mutual contact on an accepted seat) |
-| Lead member | Aakash Ijaz (provisional, HD-42 — ownership to be confirmed by the team) |
+| Lead member | Aakash Ijaz |
 | plan.md version at start | v15 |
 | Git branch | `slice/S10-S11-rides` |
 | Status | **Accepted & integrated** (batch review 25 Nov 2026, HD-41) |

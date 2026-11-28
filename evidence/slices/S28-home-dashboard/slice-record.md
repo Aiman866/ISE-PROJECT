@@ -4,7 +4,7 @@
 |---|---|
 | Slice ID | S28 |
 | Requirement(s) | FR-02…FR-14 (display only), NFR-01, NFR-04, PRD **D-30** |
-| Lead member | Aakash Ijaz (provisional, HD-42) |
+| Lead member | Aiman Noor |
 | Mode | AFK — fast mode, HD-45 |
 | plan.md version | v18 |
 | Git branch | `slice/S28-home-dashboard` |

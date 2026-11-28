@@ -4,7 +4,7 @@
 |---|---|
 | Slice ID | S27 |
 | Requirement(s) | FR-13, BR-10, BR-16, NG4, PRD **D-29** |
-| Lead member | Aakash Ijaz (provisional, HD-42) |
+| Lead member | Minal Ali |
 | Mode | AFK — fast mode, HD-45 |
 | plan.md version | v18 |
 | Git branch | `slice/S27-settle-up` |

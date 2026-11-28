@@ -4,7 +4,7 @@
 |---|---|
 | Slice ID | S01 |
 | Requirement(s) | FR-01, BR-01, BR-15 (check only), C-03, NFR-03 (auth boundary), EC-01, PRD D-07, D-14, D-15 |
-| Lead member | Aakash Ijaz |
+| Lead member | Aiman Noor |
 | Other contributors | — |
 | plan.md version at start | v04 |
 | plan.md version at end | v05 |

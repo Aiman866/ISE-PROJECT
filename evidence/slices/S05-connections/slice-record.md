@@ -4,7 +4,7 @@
 |---|---|
 | Slice ID | S05 |
 | Requirement(s) | FR-04, FR-14 (base), BR-03, BR-04, NFR-03, EC-05, EC-06, EC-23, EC-24, PRD D-09 (unordered pair), D-18 (no expiry, re-request allowed) |
-| Lead member | Aakash Ijaz (provisional, HD-42 — ownership to be confirmed by the team) |
+| Lead member | Minal Ali |
 | Other contributors | — |
 | plan.md version at start | v09 |
 | plan.md version at end | v10 |

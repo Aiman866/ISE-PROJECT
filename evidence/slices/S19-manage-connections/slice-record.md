@@ -4,7 +4,7 @@
 |---|---|
 | Slice ID | S19 (added in plan v12, ordered 7b — before S08) |
 | Requirement(s) | FR-04, FR-05, PRD v1.6 D-20 (blocked list, unblock, re-block), D-21 (remove a Connection), NFR-03 |
-| Lead member | Aakash Ijaz (requested the feature) |
+| Lead member | Minal Ali |
 | Other contributors | — |
 | plan.md version at start | v12 |
 | plan.md version at end | v13 |

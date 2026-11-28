@@ -4,7 +4,7 @@
 |---|---|
 | Slice ID | S02 |
 | Requirement(s) | FR-02 (create/edit), BR-02, NFR-03, PRD D-01 (gender), D-02 (required fields), D-03 (option lists, limits), D-12 (no photo) |
-| Lead member | Aakash Ijaz (reviewer; team may reassign) |
+| Lead member | Aiman Noor |
 | Other contributors | — |
 | plan.md version at start | v05 |
 | plan.md version at end | v07 |

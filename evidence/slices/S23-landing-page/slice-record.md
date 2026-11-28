@@ -4,7 +4,7 @@
 |---|---|
 | Slice ID | S23 |
 | Requirement(s) | NFR-04 (360 px + laptop), NFR-03 (no data to signed-out visitors), FR-01 (entry to registration); new PRD entry **D-25** |
-| Lead member | Aakash Ijaz (provisional, HD-42) |
+| Lead member | Aiman Noor |
 | plan.md version at start | v17 |
 | Git branch | `slice/S23-landing-page` |
 | Status | **Accepted & integrated** (batch review 25 Nov 2026, HD-49) |

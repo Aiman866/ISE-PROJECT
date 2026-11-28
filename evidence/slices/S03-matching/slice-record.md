@@ -4,7 +4,7 @@
 |---|---|
 | Slice ID | S03 |
 | Requirement(s) | FR-03 (friend + study partner), BR-20, BR-21, BR-22, BR-02, NFR-02, NFR-03, EC-04, EC-27, EC-28, EC-29 |
-| Lead member | Aakash Ijaz (provisional, HD-42 — ownership to be confirmed by the team) |
+| Lead member | Aiman Noor |
 | Other contributors | — |
 | plan.md version at start | v07 |
 | plan.md version at end | v08 |

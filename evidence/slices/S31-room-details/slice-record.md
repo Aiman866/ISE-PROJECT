@@ -4,7 +4,7 @@
 |---|---|
 | Slice ID | S31 |
 | Requirement(s) | FR-06, FR-07, BR-14, D-01, PRD **D-32**; HD-44 Q3 |
-| Lead member | Aakash Ijaz (provisional, HD-42) |
+| Lead member | Minal Ali |
 | Mode | AFK — fast mode, HD-45 |
 | plan.md version | v18 |
 | Git branch | `slice/S31-room-details` |

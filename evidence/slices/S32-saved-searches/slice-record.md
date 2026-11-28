@@ -4,7 +4,7 @@
 |---|---|
 | Slice ID | S32 |
 | Requirement(s) | FR-06, FR-09, FR-14, BR-12, BR-14, D-16, PRD **D-33**; HD-44 Q7 (new collections owned by Rooms and Rides) |
-| Lead member | Aakash Ijaz (provisional, HD-42) |
+| Lead member | Aakash Ijaz |
 | Mode | HITL (new collections, transactions, cascade) — fast mode, HD-45 |
 | plan.md version | v18 |
 | Git branch | `slice/S32-saved-searches` |

@@ -5,7 +5,7 @@ A website where verified students of **COMSATS, FAST and NUST (Islamabad)** find
 SE-1001 Introduction to Software Engineering — Section SE-3D — Deliverable 4 (AI-native development & final product).
 **Team:** Aiman Noor (25I-2555), Minal Ali (25I-3027), Aakash Ijaz (22I-2606) · **Client:** Samia Ali (COMSATS) · **Instructor:** Isma Ul Hassan
 
-> **Status (25 Nov 2026):** all slices S01–S16 and S18–S35 built, tested and accepted (wave 2 = S23–S35); S17 final validation re-run after wave 2. Final report: [`docs/final-report.md`](docs/final-report.md). See [`plan.md`](plan.md) (v21).
+> **Status (25 Nov 2026):** all slices S01–S16 and S18–S35 built, tested and accepted (wave 2 = S23–S35); S17 final validation re-run after wave 2. Final report: [`docs/final-report.md`](docs/final-report.md). See [`plan.md`](plan.md) (v22).
 
 ---
 

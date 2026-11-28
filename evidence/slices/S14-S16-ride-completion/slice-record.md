@@ -7,7 +7,7 @@ of seat outcomes: Rides, architecture §6.7). Each keeps its own requirement set
 |---|---|
 | Slice IDs | S14 (completion + no-shows), S15 (ratings + correction), S16 (disputes + rating challenges + admin tab) |
 | Requirement(s) | FR-11, FR-15 (disputes); BR-19, BR-23, BR-24, BR-25, BR-26, BR-27; EC-17, EC-18, EC-36; HD-11; AC-FR11-*, AC-FR15-4, AC-FR15-5 |
-| Lead member | Aakash Ijaz (provisional, HD-42 — ownership to be confirmed by the team) |
+| Lead member | Aakash Ijaz |
 | plan.md version at start | v15 (combined build to be recorded in the next plan version) |
 | Git branch | `slice/S14-S16-ride-completion` |
 | Status | **Accepted & integrated** (batch review 25 Nov 2026, HD-41) |

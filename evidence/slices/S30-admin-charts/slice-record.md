@@ -4,7 +4,7 @@
 |---|---|
 | Slice ID | S30 |
 | Requirement(s) | FR-15, HD-40 / D-24 (counts only), PRD **D-31** |
-| Lead member | Aakash Ijaz (provisional, HD-42) |
+| Lead member | Minal Ali |
 | Mode | AFK — fast mode, HD-45 |
 | plan.md version | v18 |
 | Git branch | `slice/S30-admin-charts` |

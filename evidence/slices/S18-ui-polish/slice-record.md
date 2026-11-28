@@ -4,7 +4,7 @@
 |---|---|
 | Slice ID | S18 |
 | Requirement(s) | NFR-05 (usable at 360 px), HD-27/HD-28 UI direction (dark theme, user feedback), demo readiness for S17 |
-| Lead member | Aakash Ijaz (provisional, HD-42 — ownership to be confirmed by the team) |
+| Lead member | Minal Ali |
 | plan.md version at start | v15 |
 | Git branch | `slice/S18-ui-polish` |
 | Status | **Accepted & integrated** (batch review 25 Nov 2026, HD-41) |

@@ -4,7 +4,7 @@
 |---|---|
 | Slice ID | S06 |
 | Requirement(s) | FR-05, BR-05, BR-11 (seat part later, S11), BR-13, BR-17, NFR-03, EC-06, EC-07 (expense part later, S12), PRD D-03 (report reason 10–500 chars) |
-| Lead member | Aakash Ijaz (provisional, HD-42 — ownership to be confirmed by the team) |
+| Lead member | Aakash Ijaz |
 | Other contributors | — |
 | plan.md version at start | v10 |
 | plan.md version at end | v11 |

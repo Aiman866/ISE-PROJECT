@@ -4,7 +4,7 @@
 |---|---|
 | Slice ID | S12 |
 | Requirement(s) | FR-12, FR-13, BR-10, BR-11 (block keeps expenses), BR-16 (deleted payer — S13), EC-19 … EC-22, PRD D-04 (whole rupees, payer takes the remainder), D-05 (payer's own share counts as paid), D-03 (PKR 1–1,000,000) |
-| Lead member | Aakash Ijaz (provisional, HD-42 — ownership to be confirmed by the team) |
+| Lead member | Aakash Ijaz |
 | plan.md version at start | v15 |
 | Git branch | `slice/S12-expenses` |
 | Status | **Accepted & integrated** (batch review 25 Nov 2026, HD-41) |

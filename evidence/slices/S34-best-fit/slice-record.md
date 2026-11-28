@@ -4,7 +4,7 @@
 |---|---|
 | Slice ID | S34 |
 | Requirement(s) | FR-06, BR-20, BR-21.3, BR-22, PRD **D-35**; HD-44 Q5 (optional, 70/20/10, in the engine, default unchanged) |
-| Lead member | Aakash Ijaz (provisional, HD-42) |
+| Lead member | Aiman Noor |
 | Mode | HITL (new scoring rule) — fast mode, HD-45 |
 | plan.md version | v18 |
 | Git branch | `slice/S34-best-fit` |

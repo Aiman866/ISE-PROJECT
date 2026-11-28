@@ -4,7 +4,7 @@
 |---|---|
 | Slice ID | S29 |
 | Requirement(s) | NFR-04 (usable on phone + laptop); no behaviour change, so no PRD entry |
-| Lead member | Aakash Ijaz (provisional, HD-42) |
+| Lead member | Minal Ali |
 | Mode | HITL (the team reviews the look) — fast mode, HD-45 |
 | plan.md version | v18 |
 | Git branch | `slice/S29-ui-feel` |

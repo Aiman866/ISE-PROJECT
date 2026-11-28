@@ -4,7 +4,7 @@
 |---|---|
 | Slice ID | S26 |
 | Requirement(s) | FR-02, FR-11, BR-24, BR-25, NFR-03, PRD **D-28**; HD-44 Q2 (keep BR-24) |
-| Lead member | Aakash Ijaz (provisional, HD-42) |
+| Lead member | Minal Ali |
 | Mode | HITL (privacy) — fast mode, HD-45 |
 | plan.md version | v18 |
 | Git branch | `slice/S26-trust-badges` |

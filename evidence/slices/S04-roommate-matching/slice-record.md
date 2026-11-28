@@ -4,7 +4,7 @@
 |---|---|
 | Slice ID | S04 |
 | Requirement(s) | FR-03 (roommate category), BR-14 (same-gender limit), BR-20/21/22 (roommate rules), PRD D-01 (gender) |
-| Lead member | Aakash Ijaz (provisional, HD-42 — ownership to be confirmed by the team) |
+| Lead member | Aiman Noor |
 | Other contributors | — |
 | plan.md version at start | v08 |
 | plan.md version at end | v09 |

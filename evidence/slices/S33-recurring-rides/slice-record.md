@@ -4,7 +4,7 @@
 |---|---|
 | Slice ID | S33 |
 | Requirement(s) | FR-08, BR-07, HD-12, PRD **D-34**; HD-44 Q4 (skip clashing days, max 4 weeks) |
-| Lead member | Aakash Ijaz (provisional, HD-42) |
+| Lead member | Aakash Ijaz |
 | Mode | HITL (transactions) — fast mode, HD-45 |
 | plan.md version | v18 |
 | Git branch | `slice/S33-recurring-rides` |

@@ -4,7 +4,7 @@
 |---|---|
 | Slice ID | S22 |
 | Requirement(s) | HD-40 (team request); extends FR-15 admin role; privacy: BR-25 (rater identity), FR-05 reporter identity, contact details never shown |
-| Lead member | Aakash Ijaz (provisional, HD-42 — ownership to be confirmed by the team) |
+| Lead member | Minal Ali |
 | plan.md version at start | v15 (S21, S22 to be added in the next plan version) |
 | Git branch | `slice/S22-admin-overview` |
 | Status | **Accepted & integrated** (batch review 25 Nov 2026, HD-41) |

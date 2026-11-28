@@ -4,7 +4,7 @@
 |---|---|
 | Slice ID | S08 (absorbs S09 — plan v14) |
 | Requirement(s) | FR-06, FR-07, BR-06, BR-14, BR-20–22 (roommate), BR-21.3, EC-09, EC-10, PRD D-03 (limits), D-06 (dates in PKT), D-08 (request records its listing) |
-| Lead member | Aakash Ijaz (provisional, HD-42 — ownership to be confirmed by the team) |
+| Lead member | Aakash Ijaz |
 | plan.md version at start | v14 |
 | plan.md version at end | v15 |
 | Git branch | `slice/S08-room-listings` (from `slice/S20-search-notices`, awaiting review) |

@@ -4,7 +4,7 @@
 |---|---|
 | Slice ID | S21 |
 | Requirement(s) | HD-39 (team request); supports FR-03, FR-06, FR-09 result lists and NFR-02 (smaller responses); BR-20–BR-22 unchanged |
-| Lead member | Aakash Ijaz (provisional, HD-42 — ownership to be confirmed by the team) |
+| Lead member | Minal Ali |
 | plan.md version at start | v15 (S21 to be added in the next plan version) |
 | Git branch | `slice/S21-pagination` |
 | Status | **Accepted & integrated** (batch review 25 Nov 2026, HD-41) |

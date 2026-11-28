@@ -4,7 +4,7 @@
 |---|---|
 | Slice ID | S35 |
 | Requirement(s) | FR-03, FR-04, BR-05, BR-14, BR-20, BR-21, PRD **D-36**; HD-44 Q6 (group score = lowest pair) |
-| Lead member | Aakash Ijaz (provisional, HD-42) |
+| Lead member | Aiman Noor |
 | Mode | HITL (algorithm + privacy) — fast mode, HD-45 |
 | plan.md version | v18 |
 | Git branch | `slice/S35-roommate-groups` |

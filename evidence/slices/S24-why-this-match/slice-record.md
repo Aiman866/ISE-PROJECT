@@ -4,7 +4,7 @@
 |---|---|
 | Slice ID | S24 |
 | Requirement(s) | FR-03, FR-06, BR-20, BR-22, PRD **D-26** |
-| Lead member | Aakash Ijaz (provisional, HD-42) |
+| Lead member | Aiman Noor |
 | Mode | HITL (touches the engine's response) — fast mode, HD-45 |
 | plan.md version | v18 |
 | Git branch | `slice/S24-why-this-match` |

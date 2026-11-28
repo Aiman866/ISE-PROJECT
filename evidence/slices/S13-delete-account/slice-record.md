@@ -4,7 +4,7 @@
 |---|---|
 | Slice ID | S13 |
 | Requirement(s) | FR-02 (delete), BR-12, BR-16, BR-17 (report closed when the reported account is deleted), EC-03, EC-25 (admin removal follows deletion), EC-36 / HD-11 (departed rides kept), PRD D-11 (self-deleted email may register again), D-19 (immediate hard delete except what the PRD keeps) |
-| Lead member | Aakash Ijaz (provisional, HD-42 — ownership to be confirmed by the team) |
+| Lead member | Aakash Ijaz |
 | plan.md version at start | v15 |
 | Git branch | `slice/S13-delete-account` |
 | Status | **Accepted & integrated** (batch review 25 Nov 2026, HD-41) |

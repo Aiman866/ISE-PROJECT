@@ -2,7 +2,7 @@
 
 **Course:** SE-1001 Introduction to Software Engineering · **Deliverable:** D4 (final product) · **Date:** 25 November 2026
 **Team:** Aiman Noor (25I-2555), Minal Ali (25I-3027), Aakash Ijaz (22I-2606) · **Client:** Samia Ali
-**Repository:** github.com/Aakashijaz786/ise-project · **Context:** `PRD.md` v1.8, `architecture.md`, `AGENTS.md`, ADR-001…005, `plan.md` v16
+**Repository:** github.com/Aiman866/ISE-PROJECT · **Context:** `PRD.md` v1.8, `architecture.md`, `AGENTS.md`, ADR-001…005, `plan.md` v22
 
 ---
 
@@ -147,7 +147,7 @@ The four API scenarios in `server/scripts/smoke.js` were run against the running
 
 ## 9. Group contribution summary
 
-Slice ownership is recorded **provisionally as Aakash Ijaz** for every slice (HD-42, "name Aakash for now, we will adjust later"); the team will reassign slices to Aiman Noor and Minal Ali in `plan.md`, the slice records, `evidence/workflow-evidence-log.md` and `evidence/group-contribution-log.md` before submission. Every member is expected to be able to explain the architecture, the plan history and the main decisions.
+Slice ownership follows the team's agreed work division. **Aiman Noor:** S01–S04, S20, S23–S25, S28, S34, S35, plus project setup, requirements, design documentation and shared client code. **Minal Ali:** S05, S07, S18, S19, S21, S22, S26, S27, S29–S31, plus architecture decision records, planning, the final report and evidence logs. **Aakash Ijaz:** S06, S08, S10–S17, S32, S33, plus shared server code, scripts and cross-cutting tests. Ownership was first recorded provisionally as Aakash Ijaz (HD-42) and was reassigned on 28 Nov 2026 in `plan.md` (v22), the slice records, `evidence/workflow-evidence-log.md` and `evidence/group-contribution-log.md`. Every member is expected to be able to explain the architecture, the plan history and the main decisions.
 
 ## 10. How to run
 

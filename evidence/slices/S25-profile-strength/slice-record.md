@@ -4,7 +4,7 @@
 |---|---|
 | Slice ID | S25 |
 | Requirement(s) | FR-02, FR-03, BR-21, PRD **D-27** |
-| Lead member | Aakash Ijaz (provisional, HD-42) |
+| Lead member | Aiman Noor |
 | Mode | AFK — fast mode, HD-45 |
 | plan.md version | v18 |
 | Git branch | `slice/S25-profile-strength` |

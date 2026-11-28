@@ -4,7 +4,7 @@
 |---|---|
 | Slice ID | S07 |
 | Requirement(s) | FR-15 (report review, dismiss, remove account, manage allowed email endings), BR-15, BR-13, BR-17, EC-25, EC-26, HD-13 (removal email sent once after commit, failure logged) |
-| Lead member | Aakash Ijaz (provisional, HD-42 — ownership to be confirmed by the team) |
+| Lead member | Minal Ali |
 | Other contributors | — |
 | plan.md version at start | v11 |
 | plan.md version at end | v13 |

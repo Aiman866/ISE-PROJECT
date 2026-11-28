@@ -4,7 +4,7 @@
 |---|---|
 | Slice ID | S20 (added in plan v13, ordered 7c — before S08) |
 | Requirement(s) | FR-03, PRD v1.7 D-22 (name search), HD-36 (✕ on notices) |
-| Lead member | Aakash Ijaz (requested) |
+| Lead member | Aiman Noor |
 | plan.md version at start | v13 |
 | plan.md version at end | v15 |
 | Git branch | `slice/S20-search-notices` |
